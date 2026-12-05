@@ -443,7 +443,7 @@
 			name = SoHuiUITests;
 			productName = SoHuiUITests;
 			productReference = BAFCE6015B85173CC34C9A20 /* SoHuiUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-test";
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
@@ -454,6 +454,14 @@
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					C84D1ECFF851CB5028C8F860 = {
+						TestTargetID = C96CD70E2E6DEEDE366BAEBF;
+					};
+					8BA1063AF72AF6E382B2DC35 = {
+						TestTargetID = C96CD70E2E6DEEDE366BAEBF;
+					};
+				};
 			};
 			buildConfigurationList = 9B7A4A2B574091F58331C211 /* Build configuration list for PBXProject "SoHui" */;
 			compatibilityVersion = "Xcode 14.0";
@@ -661,6 +669,10 @@
 				CODE_SIGN_ENTITLEMENTS = "SoHui/Configuration/SoHui.entitlements";
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = "SoHui/Configuration/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.personal.sohui";
 				PRODUCT_NAME = SoHui;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -675,6 +687,10 @@
 				CODE_SIGN_ENTITLEMENTS = "SoHui/Configuration/SoHui.entitlements";
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = "SoHui/Configuration/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.personal.sohui";
 				PRODUCT_NAME = SoHui;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -686,6 +702,11 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.personal.sohui.tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoHui.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SoHui";
@@ -697,6 +718,11 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.personal.sohui.tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoHui.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SoHui";
@@ -707,6 +733,11 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.personal.sohui.uitests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_TARGET_NAME = SoHui;
@@ -717,6 +748,11 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.personal.sohui.uitests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_TARGET_NAME = SoHui;

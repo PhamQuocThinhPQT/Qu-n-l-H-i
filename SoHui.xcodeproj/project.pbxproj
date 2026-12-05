@@ -116,10 +116,10 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		74B4370AA2C9AAF9D9A280E6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = SoHui/Resources/Assets.xcassets; sourceTree = "<group>"; };
-		34F5695BF8D07637DEDABED4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = SoHui/Configuration/Info.plist; sourceTree = "<group>"; };
-		DFB97E495CBDFBF7C11B6BE8 /* SoHui.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SoHui/Configuration/SoHui.entitlements; sourceTree = "<group>"; };
-		CFBBF51B237C51DF1CC692C5 /* GoogleOAuth.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text; path = SoHui/Configuration/GoogleOAuth.xcconfig.example; sourceTree = "<group>"; };
+		74B4370AA2C9AAF9D9A280E6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "SoHui/Resources/Assets.xcassets"; sourceTree = "<group>"; };
+		34F5695BF8D07637DEDABED4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "SoHui/Configuration/Info.plist"; sourceTree = "<group>"; };
+		DFB97E495CBDFBF7C11B6BE8 /* SoHui.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "SoHui/Configuration/SoHui.entitlements"; sourceTree = "<group>"; };
+		CFBBF51B237C51DF1CC692C5 /* GoogleOAuth.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text; path = "SoHui/Configuration/GoogleOAuth.xcconfig.example"; sourceTree = "<group>"; };
 		AE159272D0319B8C9182D1BC /* SoHui.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SoHui.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		39A4102551B25C823BA2CC68 /* SoHuiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SoHuiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BAFCE6015B85173CC34C9A20 /* SoHuiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SoHuiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -613,7 +613,7 @@
 
 /* Begin XCBuildConfiguration section */
 		720053A8D23AE1812A418094 /* Debug */ = {
-			isa = PBXBuildConfiguration;
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -621,7 +621,7 @@
 				DEVELOPMENT_LANGUAGE = vi;
 				ENABLE_TESTABILITY = YES;
 				GOOGLE_IOS_CLIENT_ID = "";
-				GOOGLE_REVERSED_CLIENT_ID = com.googleusercontent.apps.placeholder;
+				GOOGLE_REVERSED_CLIENT_ID = "com.googleusercontent.apps.placeholder";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0.0;
 				SDKROOT = iphoneos;
@@ -634,14 +634,14 @@
 			name = Debug;
 		};
 		935AC6FFCB996012ECD3A455 /* Release */ = {
-			isa = PBXBuildConfiguration;
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_LANGUAGE = vi;
 				GOOGLE_IOS_CLIENT_ID = "";
-				GOOGLE_REVERSED_CLIENT_ID = com.googleusercontent.apps.placeholder;
+				GOOGLE_REVERSED_CLIENT_ID = "com.googleusercontent.apps.placeholder";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0.0;
 				SDKROOT = iphoneos;
@@ -654,70 +654,70 @@
 			name = Release;
 		};
 		6FD51FE8A48050B44AFCCF21 /* Debug */ = {
-			isa = PBXBuildConfiguration;
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = SoHui/Configuration/SoHui.entitlements;
+				CODE_SIGN_ENTITLEMENTS = "SoHui/Configuration/SoHui.entitlements";
 				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = SoHui/Configuration/Info.plist;
-				PRODUCT_BUNDLE_IDENTIFIER = com.personal.sohui;
+				INFOPLIST_FILE = "SoHui/Configuration/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.personal.sohui";
 				PRODUCT_NAME = SoHui;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 			};
 			name = Debug;
 		};
 		B2F784F5305FC92A81050698 /* Release */ = {
-			isa = PBXBuildConfiguration;
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = SoHui/Configuration/SoHui.entitlements;
+				CODE_SIGN_ENTITLEMENTS = "SoHui/Configuration/SoHui.entitlements";
 				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = SoHui/Configuration/Info.plist;
-				PRODUCT_BUNDLE_IDENTIFIER = com.personal.sohui;
+				INFOPLIST_FILE = "SoHui/Configuration/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.personal.sohui";
 				PRODUCT_NAME = SoHui;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 			};
 			name = Release;
 		};
 		4F1805E2FEC17D315B8F5CF3 /* Debug */ = {
-			isa = PBXBuildConfiguration;
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				GENERATE_INFOPLIST_FILE = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.personal.sohui.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.personal.sohui.tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoHui.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SoHui";
 			};
 			name = Debug;
 		};
 		68D252F1D9E55DEBB9712E88 /* Release */ = {
-			isa = PBXBuildConfiguration;
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				GENERATE_INFOPLIST_FILE = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.personal.sohui.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.personal.sohui.tests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoHui.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SoHui";
 			};
 			name = Release;
 		};
 		FF7DC89E05A21E0233B52F8D /* Debug */ = {
-			isa = PBXBuildConfiguration;
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				GENERATE_INFOPLIST_FILE = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.personal.sohui.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.personal.sohui.uitests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_TARGET_NAME = SoHui;
 			};
 			name = Debug;
 		};
 		0BABE679A43EDD5F5CE5F451 /* Release */ = {
-			isa = PBXBuildConfiguration;
+			isa = XCBuildConfiguration;
 			buildSettings = {
 				GENERATE_INFOPLIST_FILE = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.personal.sohui.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.personal.sohui.uitests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_TARGET_NAME = SoHui;
 			};
@@ -727,7 +727,7 @@
 
 /* Begin XCConfigurationList section */
 		9B7A4A2B574091F58331C211 /* Build configuration list for PBXProject "SoHui" */ = {
-			isa = PBXConfigurationList;
+			isa = XCConfigurationList;
 			buildConfigurations = (
 				720053A8D23AE1812A418094 /* Debug */,
 				935AC6FFCB996012ECD3A455 /* Release */,
@@ -736,7 +736,7 @@
 			defaultConfigurationName = Release;
 		};
 		94CF95064F0B2CB934AF2EA1 /* Build configuration list for PBXNativeTarget "SoHui" */ = {
-			isa = PBXConfigurationList;
+			isa = XCConfigurationList;
 			buildConfigurations = (
 				6FD51FE8A48050B44AFCCF21 /* Debug */,
 				B2F784F5305FC92A81050698 /* Release */,
@@ -745,7 +745,7 @@
 			defaultConfigurationName = Release;
 		};
 		108AA02AEE8595A821BF66A8 /* Build configuration list for PBXNativeTarget "SoHuiTests" */ = {
-			isa = PBXConfigurationList;
+			isa = XCConfigurationList;
 			buildConfigurations = (
 				4F1805E2FEC17D315B8F5CF3 /* Debug */,
 				68D252F1D9E55DEBB9712E88 /* Release */,
@@ -754,7 +754,7 @@
 			defaultConfigurationName = Release;
 		};
 		D3FAC1926503F40B7B174640 /* Build configuration list for PBXNativeTarget "SoHuiUITests" */ = {
-			isa = PBXConfigurationList;
+			isa = XCConfigurationList;
 			buildConfigurations = (
 				FF7DC89E05A21E0233B52F8D /* Debug */,
 				0BABE679A43EDD5F5CE5F451 /* Release */,

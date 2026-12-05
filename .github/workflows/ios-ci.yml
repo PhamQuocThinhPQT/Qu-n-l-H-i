@@ -32,6 +32,14 @@ jobs:
             cp SoHui/Configuration/GoogleOAuth.xcconfig.example SoHui/Configuration/GoogleOAuth.xcconfig
           fi
 
+      - name: Validate project.pbxproj
+        run: |
+          plutil -lint SoHui.xcodeproj/project.pbxproj 2>&1 || {
+            OUT=$(plutil -lint SoHui.xcodeproj/project.pbxproj 2>&1 || true)
+            echo "::error::$OUT"
+            exit 1
+          }
+
       - name: Resolve Swift Packages
         run: |
           set -o pipefail

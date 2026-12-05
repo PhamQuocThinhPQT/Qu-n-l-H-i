@@ -29,6 +29,8 @@ jobs:
           fi
 
       - name: Install XcodeGen & regenerate project
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
         run: |
           if ! command -v xcodegen >/dev/null 2>&1; then
             brew install xcodegen
@@ -41,11 +43,29 @@ jobs:
 
       - name: Run Unit & UI Tests
         run: |
-          DEST="platform=iOS Simulator,name=iPhone 16,OS=latest"
+          SIM_UDID=$(xcrun simctl list devices available -j | python3 -c "
+          import json, sys
+          data = json.load(sys.stdin)
+          candidates = []
+          for runtime, devs in data.get('devices', {}).items():
+              if 'iOS' not in runtime:
+                  continue
+              for d in devs:
+                  if d.get('isAvailable') and 'iPhone' in d.get('name', ''):
+                      candidates.append((runtime, d['name'], d['udid']))
+          candidates.sort(key=lambda x: (x[0], 'Pro' not in x[1], x[1]))
+          print(candidates[-1][2] if candidates else '')
+          ")
+          if [ -z "$SIM_UDID" ]; then
+            echo "No available iPhone Simulator found"
+            xcrun simctl list devices available
+            exit 1
+          fi
+          echo "Using Simulator UDID: $SIM_UDID"
           xcodebuild test \
             -project SoHui.xcodeproj \
             -scheme SoHui \
-            -destination "$DEST" \
+            -destination "platform=iOS Simulator,id=$SIM_UDID" \
             -resultBundlePath TestResults.xcresult \
             CODE_SIGNING_ALLOWED=NO
 
@@ -73,7 +93,9 @@ jobs:
             cp SoHui/Configuration/GoogleOAuth.xcconfig.example SoHui/Configuration/GoogleOAuth.xcconfig
           fi
 
-      - name: Install XcodeGen & generate project
+      - name: Install XcodeGen & regenerate project
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
         run: |
           if ! command -v xcodegen >/dev/null 2>&1; then
             brew install xcodegen

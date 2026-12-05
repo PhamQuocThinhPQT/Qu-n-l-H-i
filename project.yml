@@ -3,7 +3,6 @@ options:
   bundleIdPrefix: com.personal
   deploymentTarget:
     iOS: "16.0"
-  xcodeVersion: "16.0"
   defaultConfig: Debug
   createIntermediateGroups: true
 
@@ -31,8 +30,6 @@ settings:
     MARKETING_VERSION: "1.0.0"
     CURRENT_PROJECT_VERSION: "1"
     DEVELOPMENT_LANGUAGE: vi
-    GOOGLE_IOS_CLIENT_ID: ""
-    GOOGLE_REVERSED_CLIENT_ID: "com.googleusercontent.apps.placeholder"
 
 targets:
   SoHui:
@@ -43,8 +40,6 @@ targets:
       - path: SoHui
         excludes:
           - "Configuration/**"
-    resources:
-      - path: SoHui/Resources/Assets.xcassets
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.personal.sohui
@@ -75,6 +70,7 @@ targets:
       - target: SoHui
     settings:
       base:
+        GENERATE_INFOPLIST_FILE: YES
         PRODUCT_BUNDLE_IDENTIFIER: com.personal.sohui.tests
         TEST_HOST: "$(BUILT_PRODUCTS_DIR)/SoHui.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SoHui"
         BUNDLE_LOADER: "$(TEST_HOST)"
@@ -89,6 +85,7 @@ targets:
       - target: SoHui
     settings:
       base:
+        GENERATE_INFOPLIST_FILE: YES
         PRODUCT_BUNDLE_IDENTIFIER: com.personal.sohui.uitests
         TEST_TARGET_NAME: SoHui
 
@@ -97,8 +94,8 @@ schemes:
     build:
       targets:
         SoHui: all
-        SoHuiTests: [test]
-        SoHuiUITests: [test]
+        SoHuiTests: [testing]
+        SoHuiUITests: [testing]
     run:
       config: Debug
     test:

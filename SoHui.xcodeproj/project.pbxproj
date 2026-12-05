@@ -94,6 +94,8 @@
 		B86748287B007D0C4CACD707 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 72A6F06B329C4E16AB557358 /* GoogleSignIn */; };
 		325A205FF5EB5092ED04CA84 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 816C231D263D9C1ED74BAAAB /* GoogleSignInSwift */; };
 		008C907C7D84D4D6851672D5 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 04F1CA531284843C92268F03 /* ZIPFoundation */; };
+		F9E80EDB78E8E0AFDC555188 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = BFB941F3E5203AE4FE53F95A /* GRDB */; };
+		5E312A4992D3B523F593AB61 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 74CB70AAC0882AE194A02C94 /* ZIPFoundation */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -221,6 +223,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F9E80EDB78E8E0AFDC555188 /* GRDB in Frameworks */,
+				5E312A4992D3B523F593AB61 /* ZIPFoundation in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -416,6 +420,10 @@
 				1B8EBDF6ECB4F7DB334D6D8B /* PBXTargetDependency */,
 			);
 			name = SoHuiTests;
+			packageProductDependencies = (
+				BFB941F3E5203AE4FE53F95A /* GRDB */,
+				74CB70AAC0882AE194A02C94 /* ZIPFoundation */,
+			);
 			productName = SoHuiTests;
 			productReference = 39A4102551B25C823BA2CC68 /* SoHuiTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -619,6 +627,7 @@
 				SDKROOT = iphoneos;
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -638,6 +647,7 @@
 				SDKROOT = iphoneos;
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_CONCURRENCY = minimal;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -798,6 +808,16 @@
 			productName = GoogleSignInSwift;
 		};
 		04F1CA531284843C92268F03 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8BECF1D478B9216D431B4948 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+		BFB941F3E5203AE4FE53F95A /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8DAA351BB2374C1708F22ED5 /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+		74CB70AAC0882AE194A02C94 /* ZIPFoundation */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 8BECF1D478B9216D431B4948 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
 			productName = ZIPFoundation;

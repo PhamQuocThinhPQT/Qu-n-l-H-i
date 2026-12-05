@@ -17,10 +17,14 @@ jobs:
       - name: Checkout source
         uses: actions/checkout@v4
 
-      - name: Select Xcode
+      - name: Select latest Xcode
         run: |
-          sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
-          xcodebuild -version
+          XCODE_APP=$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -n 1)
+          if [ -n "$XCODE_APP" ]; then
+            sudo xcode-select -s "$XCODE_APP/Contents/Developer"
+          fi
+          XCODE_VER=$(xcodebuild -version | tr '\n' ' ')
+          echo "::notice::Using $XCODE_VER"
 
       - name: Prepare Google OAuth config fallback
         run: |
@@ -28,21 +32,17 @@ jobs:
             cp SoHui/Configuration/GoogleOAuth.xcconfig.example SoHui/Configuration/GoogleOAuth.xcconfig
           fi
 
-      - name: Install XcodeGen & regenerate project
-        env:
-          HOMEBREW_NO_AUTO_UPDATE: "1"
-        run: |
-          if ! command -v xcodegen >/dev/null 2>&1; then
-            brew install xcodegen
-          fi
-          xcodegen generate
-
       - name: Resolve Swift Packages
         run: |
-          xcodebuild -resolvePackageDependencies -project SoHui.xcodeproj -scheme SoHui
+          set -o pipefail
+          xcodebuild -resolvePackageDependencies -project SoHui.xcodeproj -scheme SoHui 2>&1 | tee resolve.log || {
+            grep -E "error:|fatal:" resolve.log | head -n 20 | while IFS= read -r line; do echo "::error::$line"; done
+            exit 1
+          }
 
       - name: Run Unit & UI Tests
         run: |
+          set -o pipefail
           SIM_UDID=$(xcrun simctl list devices available -j | python3 -c "
           import json, sys
           data = json.load(sys.stdin)
@@ -57,17 +57,20 @@ jobs:
           print(candidates[-1][2] if candidates else '')
           ")
           if [ -z "$SIM_UDID" ]; then
-            echo "No available iPhone Simulator found"
+            echo "::error::No available iPhone Simulator found"
             xcrun simctl list devices available
             exit 1
           fi
-          echo "Using Simulator UDID: $SIM_UDID"
+          echo "::notice::Using Simulator UDID: $SIM_UDID"
           xcodebuild test \
             -project SoHui.xcodeproj \
             -scheme SoHui \
             -destination "platform=iOS Simulator,id=$SIM_UDID" \
             -resultBundlePath TestResults.xcresult \
-            CODE_SIGNING_ALLOWED=NO
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee xcode_test.log || {
+            grep -E "error:|FAILED|failed\)|fatal:" xcode_test.log | head -n 30 | while IFS= read -r line; do echo "::error::$line"; done
+            exit 1
+          }
 
       - name: Upload Test Results
         if: always()
@@ -87,23 +90,23 @@ jobs:
       - name: Checkout source
         uses: actions/checkout@v4
 
+      - name: Select latest Xcode
+        run: |
+          XCODE_APP=$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -n 1)
+          if [ -n "$XCODE_APP" ]; then
+            sudo xcode-select -s "$XCODE_APP/Contents/Developer"
+          fi
+          xcodebuild -version
+
       - name: Prepare Google OAuth config fallback
         run: |
           if [ ! -f SoHui/Configuration/GoogleOAuth.xcconfig ]; then
             cp SoHui/Configuration/GoogleOAuth.xcconfig.example SoHui/Configuration/GoogleOAuth.xcconfig
           fi
 
-      - name: Install XcodeGen & regenerate project
-        env:
-          HOMEBREW_NO_AUTO_UPDATE: "1"
-        run: |
-          if ! command -v xcodegen >/dev/null 2>&1; then
-            brew install xcodegen
-          fi
-          xcodegen generate
-
       - name: Build iOS App Archive (Unsigned)
         run: |
+          set -o pipefail
           xcodebuild build \
             -project SoHui.xcodeproj \
             -scheme SoHui \
@@ -113,7 +116,10 @@ jobs:
             -derivedDataPath build/DerivedData \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGN_IDENTITY=""
+            CODE_SIGN_IDENTITY="" 2>&1 | tee xcode_build.log || {
+            grep -E "error:|fatal:" xcode_build.log | head -n 30 | while IFS= read -r line; do echo "::error::$line"; done
+            exit 1
+          }
 
       - name: Package Unsigned IPA
         run: |

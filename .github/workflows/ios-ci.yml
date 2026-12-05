@@ -43,7 +43,10 @@ jobs:
       - name: Resolve Swift Packages
         run: |
           set -o pipefail
-          xcodebuild -resolvePackageDependencies -project SoHui.xcodeproj -scheme SoHui 2>&1 | tee resolve.log || {
+          xcodebuild -resolvePackageDependencies \
+            -project SoHui.xcodeproj \
+            -scheme SoHui \
+            -derivedDataPath build/DerivedData 2>&1 | tee resolve.log || {
             grep -E "error:|fatal:" resolve.log | head -n 20 | while IFS= read -r line; do echo "::error::$line"; done
             exit 1
           }
@@ -74,7 +77,10 @@ jobs:
             -project SoHui.xcodeproj \
             -scheme SoHui \
             -destination "platform=iOS Simulator,id=$SIM_UDID" \
+            -derivedDataPath build/DerivedData \
             -resultBundlePath TestResults.xcresult \
+            SWIFT_ENABLE_EXPLICIT_MODULES=NO \
+            _EXPERIMENTAL_SWIFT_EXPLICIT_MODULES=NO \
             CODE_SIGNING_ALLOWED=NO 2>&1 | tee xcode_test.log || {
             grep -E "error:|FAILED|failed\)|fatal:" xcode_test.log | head -n 30 | while IFS= read -r line; do echo "::error::$line"; done
             exit 1
@@ -122,6 +128,8 @@ jobs:
             -sdk iphoneos \
             -destination "generic/platform=iOS" \
             -derivedDataPath build/DerivedData \
+            SWIFT_ENABLE_EXPLICIT_MODULES=NO \
+            _EXPERIMENTAL_SWIFT_EXPLICIT_MODULES=NO \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" 2>&1 | tee xcode_build.log || {

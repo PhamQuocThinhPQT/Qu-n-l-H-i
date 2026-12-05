@@ -1,0 +1,27 @@
+# Xcode & Swift
+DerivedData/
+.build/
+.swiftpm/
+*.xcuserdata
+*.xcuserstate
+*.moved-aside
+*.hmap
+*.ipa
+*.xcarchive
+*.dSYM.zip
+*.dSYM
+xcuserdata/
+
+# Secrets & local OAuth configuration (giữ lại file .example)
+SoHui/Configuration/GoogleOAuth.xcconfig
+GoogleService-Info.plist
+*.p12
+*.mobileprovision
+
+# macOS & Windows
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test artifacts
+TestResults.xcresult/

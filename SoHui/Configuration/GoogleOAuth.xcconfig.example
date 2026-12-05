@@ -1,0 +1,7 @@
+// Cấu hình mẫu cho Google Sign-In & Google Drive API (iOS)
+// 1. Tạo OAuth 2.0 Client ID loại "iOS" trong Google Cloud Console với Bundle ID: com.personal.sohui
+// 2. Sao chép file này thành `SoHui/Configuration/GoogleOAuth.xcconfig` (file thật đã nằm trong .gitignore)
+// 3. Điền Client ID thật của bạn (KHÔNG cần Client Secret cho iOS OAuth client)
+
+GOOGLE_IOS_CLIENT_ID = REPLACE_WITH_YOUR_CLIENT_ID.apps.googleusercontent.com
+GOOGLE_REVERSED_CLIENT_ID = com.googleusercontent.apps.REPLACE_WITH_YOUR_CLIENT_ID

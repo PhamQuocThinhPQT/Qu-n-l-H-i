@@ -1,0 +1,107 @@
+name: iOS Build & Test (Sổ Hụi)
+
+on:
+  push:
+    branches: [ main, master, develop ]
+  pull_request:
+    branches: [ main, master, develop ]
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: Build & Unit/UI Tests (iOS Simulator)
+    runs-on: macos-15
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
+          xcodebuild -version
+
+      - name: Prepare Google OAuth config fallback
+        run: |
+          if [ ! -f SoHui/Configuration/GoogleOAuth.xcconfig ]; then
+            cp SoHui/Configuration/GoogleOAuth.xcconfig.example SoHui/Configuration/GoogleOAuth.xcconfig
+          fi
+
+      - name: Install XcodeGen & regenerate project
+        run: |
+          if ! command -v xcodegen >/dev/null 2>&1; then
+            brew install xcodegen
+          fi
+          xcodegen generate
+
+      - name: Resolve Swift Packages
+        run: |
+          xcodebuild -resolvePackageDependencies -project SoHui.xcodeproj -scheme SoHui
+
+      - name: Run Unit & UI Tests
+        run: |
+          DEST="platform=iOS Simulator,name=iPhone 16,OS=latest"
+          xcodebuild test \
+            -project SoHui.xcodeproj \
+            -scheme SoHui \
+            -destination "$DEST" \
+            -resultBundlePath TestResults.xcresult \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Upload Test Results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: TestResults.xcresult
+          path: TestResults.xcresult
+          if-no-files-found: ignore
+
+  build-ipa:
+    name: Build Unsigned IPA (For Sideload / Personal Signing)
+    runs-on: macos-15
+    needs: test
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Prepare Google OAuth config fallback
+        run: |
+          if [ ! -f SoHui/Configuration/GoogleOAuth.xcconfig ]; then
+            cp SoHui/Configuration/GoogleOAuth.xcconfig.example SoHui/Configuration/GoogleOAuth.xcconfig
+          fi
+
+      - name: Install XcodeGen & generate project
+        run: |
+          if ! command -v xcodegen >/dev/null 2>&1; then
+            brew install xcodegen
+          fi
+          xcodegen generate
+
+      - name: Build iOS App Archive (Unsigned)
+        run: |
+          xcodebuild build \
+            -project SoHui.xcodeproj \
+            -scheme SoHui \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+
+      - name: Package Unsigned IPA
+        run: |
+          mkdir -p build/Payload
+          cp -R build/DerivedData/Build/Products/Release-iphoneos/SoHui.app build/Payload/
+          cd build
+          zip -r -y SoHui-unsigned.ipa Payload
+
+      - name: Upload Unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: SoHui-unsigned-ipa
+          path: build/SoHui-unsigned.ipa

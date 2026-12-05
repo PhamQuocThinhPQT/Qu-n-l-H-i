@@ -1,0 +1,808 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F43B67D1A5E171CC5FF54E75 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 74B4370AA2C9AAF9D9A280E6 /* Assets.xcassets */; };
+		C52859B31E01B391999A23E3 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF4E881ADE68DB3B682B6438 /* AppDependencies.swift */; };
+		251454D4CF12CF252D3708ED /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1DE52511EF275E2D1A44994 /* MainTabView.swift */; };
+		E21923515B37FD5B3C9C2E02 /* SoHuiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FA5F198CA67593DED8B6C72 /* SoHuiApp.swift */; };
+		02A62DED50546FB8ABBB7A1C /* ShareSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 106C1DA3DD2B909C78E78C52 /* ShareSheetView.swift */; };
+		D1CD78BAE7F9FBD6BCE52D2A /* SharedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB3B2CE1BC47BC2CB89AF092 /* SharedViews.swift */; };
+		ACD7D836F44C9DFC84001766 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FE166216E0B2C014614299A /* Theme.swift */; };
+		F6EAD12658CC55BEBF880D78 /* VNDTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 583042E9BB3D8F741FA0BBFC /* VNDTextField.swift */; };
+		90B7642EEEDC1248A7F4D40A /* DatabaseMigrations.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC16DB88D9D116DEFECB171C /* DatabaseMigrations.swift */; };
+		80BA955A2BAA311D3E21A863 /* DatabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 392EBB698FEC28AADBED6E45 /* DatabaseService.swift */; };
+		FC38D72B1D99E2C44D6CA5DA /* AppEnums.swift in Sources */ = {isa = PBXBuildFile; fileRef = E578E7D7F6836F7D46C808C1 /* AppEnums.swift */; };
+		16FA1D012657D02131C56DBC /* AppSetting.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE44163147490363BE75CB90 /* AppSetting.swift */; };
+		74527B05A746B8E3EBFF75AB /* AuditLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B425924966E07E222E9C27A /* AuditLog.swift */; };
+		9465AAE36D64A31CD75177A9 /* BackupHistoryRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BBC71CC979CBE474431C138 /* BackupHistoryRecord.swift */; };
+		9885ECED67205673F08449FA /* HuiDraw.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94D5C1B3FF14CEA008F092C1 /* HuiDraw.swift */; };
+		8EFF77F1D6D2A07658E09278 /* HuiGridReportModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37768815CED0FA58CA0F0BC5 /* HuiGridReportModel.swift */; };
+		701573976528B538ADD2CAD6 /* HuiGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = B349C27E43DFC5F6736F15ED /* HuiGroup.swift */; };
+		A386DB548B4DDAD63B26BAA1 /* HuiPeriod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17C37237616C50C4CBFC450A /* HuiPeriod.swift */; };
+		83E3B09280474F133930CBE4 /* HuiShare.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6DC905EF7B3ECFA50E5272F /* HuiShare.swift */; };
+		854E302908B2124DBBA1E6B7 /* Member.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44913AB003B902CAB79AD51F /* Member.swift */; };
+		07E5F3E841183BBA9654E4D9 /* AuditLogRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31131CD35BE58EB17000F522 /* AuditLogRepository.swift */; };
+		039B1AFACE35EB3A99C250AA /* BackupHistoryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A52E677AA336CA9CACC8AA /* BackupHistoryRepository.swift */; };
+		41F487E08FE50BBDF7888964 /* HuiDrawRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432B5B8C7E9584ED7A8A79DB /* HuiDrawRepository.swift */; };
+		E3F4692CB13A7900F5963AC2 /* HuiGroupRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C4572AC1F83104719BDF5ED /* HuiGroupRepository.swift */; };
+		B6FFB0D2F9FC68BB825B511D /* HuiPeriodRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA62E0C0B682DEE8CBF9900C /* HuiPeriodRepository.swift */; };
+		1EF217AB0F7B26DB4FEE63A0 /* HuiShareRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E4B98C61959F814E2644D09 /* HuiShareRepository.swift */; };
+		6EB80C40360D500536A0B66E /* MemberRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 824BF69D864E611E3AAFCB62 /* MemberRepository.swift */; };
+		35A01EEDA9D2AA7250BF71BC /* SettingsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E9B4224DA4FCF2BCC23DDB /* SettingsRepository.swift */; };
+		654D9D1531A8AB5343051619 /* AppLockService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D2672332ED6DE57119CA7BD /* AppLockService.swift */; };
+		07D605785348C0A485A195EC /* EncryptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EC6EBAEFD51DD4D8EA8AA69 /* EncryptionService.swift */; };
+		D8A080B5EDBC8FBAC2CB9935 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8437BEB94556CA87AF86ADF8 /* KeychainService.swift */; };
+		85173353912242C84AAA0B0A /* BackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 851E4E4ED52464C983D67651 /* BackupService.swift */; };
+		69DF454F8E850F90DA06617E /* DemoDataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58BEEE9C24BF5BAAEC9C2845 /* DemoDataSeeder.swift */; };
+		E42DDE50FE57A34A51AAEF3B /* ExcelExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4666B91E2993219FF9B07516 /* ExcelExportService.swift */; };
+		D4660CCE07280895F1FF365C /* ExportTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6BF2DB6ACB10679F937ADE1 /* ExportTypes.swift */; };
+		137B683D63A251D2ACF8947E /* GoogleAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 917AFB9BEEEFC58649A32F1B /* GoogleAuthService.swift */; };
+		5A05EE5E66A65FFDDA67C039 /* GoogleDriveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5E46F8FEABE104D262CEEF3 /* GoogleDriveService.swift */; };
+		41FA59062B99D441BE22D8AA /* HuiDrawService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B93EFF2B8735D6E108AE1A94 /* HuiDrawService.swift */; };
+		869CD7D1F2CFDDEC677876A7 /* HuiGroupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A40157B9D65C52877A646E1 /* HuiGroupService.swift */; };
+		9562D7B0932944C6E190BE28 /* HuiScheduleService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E272163C3A2F1456306416F /* HuiScheduleService.swift */; };
+		3F44F0D8C08CFD2D0C75330E /* MemberService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47A8617315ED6C5C589FBF66 /* MemberService.swift */; };
+		0C5B383D26B186A9A45B6792 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7F824BBCB597F8BE7B5F864 /* NotificationService.swift */; };
+		F85784B344539670C20D9483 /* PDFExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02CE32B90456670FA73142FD /* PDFExportService.swift */; };
+		A8C07BEDB02B8B77284FDB9E /* PNGExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28FD20F4DEA5A10AFDECC1C8 /* PNGExportService.swift */; };
+		0A60B267FF309CA09FCDABEC /* ReportTableRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 901AC44DD78C7A3A2031A05A /* ReportTableRenderer.swift */; };
+		B6922EA259B190A3D28650EB /* RestoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C54450EBF5F8BB39012D69 /* RestoreService.swift */; };
+		8B9FB892C52F5511AF1E78FE /* AppLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94FDE985385BF245BF2594FA /* AppLogger.swift */; };
+		458AB015E4D397989F0D17EB /* CurrencyFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C4B32A3D902BECD5C135464 /* CurrencyFormatter.swift */; };
+		266E07A0F4C1607E26CB222F /* SafeFileNamer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A658EC4614850999EFEEA724 /* SafeFileNamer.swift */; };
+		8F43AA666A4A4ABE7CC81016 /* VietnamCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = E12A063D9EE0CC4EC6B319DC /* VietnamCalendar.swift */; };
+		1E75E37EE9F737A7E34720E7 /* BackupHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2FA6BEF3A03BAD2BC62FB48 /* BackupHistoryView.swift */; };
+		FB507813B0FABE4886F00FE0 /* BackupPasswordSetupSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11BF52FCF24DA37FF1584852 /* BackupPasswordSetupSheet.swift */; };
+		DDCDA67E741D741BADC021FC /* BackupSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5468A8267D54D14486CA5DB /* BackupSettingsView.swift */; };
+		71F009AA34B6E6AA07911E6E /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 526CD5CB5CE5F89CA6EA792A /* DashboardView.swift */; };
+		E6A5BCC98D3264B5CDE5533D /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF1B83505DD18CD084438259 /* DashboardViewModel.swift */; };
+		57BFA75534003444CFC8102B /* AuditHistorySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94BD7E03495CC5B9DB3DA451 /* AuditHistorySheet.swift */; };
+		E1A705BAC791278B81D8B2A1 /* DrawEntrySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7EB6F8378CA4636859876DC /* DrawEntrySheet.swift */; };
+		7CF9A36487F026F0B9EC51D5 /* ExportOptionsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DBDCEAC16630BBD3D921B46 /* ExportOptionsSheet.swift */; };
+		7A7CB789780DB9DD946A8914 /* ExportPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F21C3877EBDC095C888AB51 /* ExportPreviewView.swift */; };
+		31F7A474A703DECAF3D55529 /* HuiGridCollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A20C7C6CD43C2693789B91 /* HuiGridCollectionView.swift */; };
+		64C33AEDB8B6C210F61FEF04 /* HuiGridCollectionViewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34E0DF842C9F0D91003A6873 /* HuiGridCollectionViewLayout.swift */; };
+		84869315029BDAC34B61826A /* HuiGridScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B663AA916576C3E4DF9DF /* HuiGridScreen.swift */; };
+		2BEF1E06DEE947297AD9D753 /* HuiGridViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6FC489E01185364458819FA /* HuiGridViewModel.swift */; };
+		E5B1F1AE069215405DB6E95F /* HuiGroupDetailOverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A0DFA8BDFDC15815CB38749 /* HuiGroupDetailOverviewView.swift */; };
+		F55F379C8FD1237BF9FC0CA4 /* HuiGroupEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 942F36840EE2F17F93C7F724 /* HuiGroupEditorView.swift */; };
+		03A69E13BAB08F51EB858009 /* HuiGroupEditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADE8B35909B06200CFF83977 /* HuiGroupEditorViewModel.swift */; };
+		19A3DCD805F56D87FC695C70 /* HuiGroupsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A16F571E7A8644D91FC41F36 /* HuiGroupsListView.swift */; };
+		38ED9BCF815581D79BF8EA6B /* HuiGroupsListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE9FE85210360A6A6DFAED0D /* HuiGroupsListViewModel.swift */; };
+		2A4B280460BC9349B4C7A3A1 /* PeriodScheduleEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB399464D06897BE9BA08CAC /* PeriodScheduleEditorView.swift */; };
+		608A53B298624A3A5DFA4EF7 /* MemberDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57AA3F86620A37AFBA0A2FD1 /* MemberDetailView.swift */; };
+		57DBC7E1EB24A79C02E76245 /* MembersListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F5908DF3CAD28312045E9E0 /* MembersListView.swift */; };
+		829F1639D255B5BD533CD9DF /* MembersListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E7785F56209BD5F4194E3AE /* MembersListViewModel.swift */; };
+		7A2A09990F3D13C3CB8B1B82 /* QuickAddSharesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 375FDE5B6D2022F577ECF629 /* QuickAddSharesSheet.swift */; };
+		A47426B3B73F4B1D29F6C5A2 /* ReorderSharesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC9BB730EAEF481601E720DE /* ReorderSharesView.swift */; };
+		C956FEFED77A8D35DBD914C5 /* RestoreFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5EFEEBCFB0CBBDC220373F9 /* RestoreFlowView.swift */; };
+		0A5A7C92452AA293FFA1A7A8 /* AppLockOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE89E3FEC4E2131AFBFEC02C /* AppLockOverlayView.swift */; };
+		FF8295E70BACBDDA7B25E76C /* InfoPagesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5B2951A884D12A7B499A3AD /* InfoPagesViews.swift */; };
+		5F205FCB296D93260995EB50 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9848D7DF34E55119F658D0A /* SettingsView.swift */; };
+		B147A818867FA00CD9C60093 /* TrashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B23845892517C617CACEADF /* TrashView.swift */; };
+		B240CB3ACEC3D3BEB4710CA2 /* Phase1And2Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A294E9200FC093329045F8FA /* Phase1And2Tests.swift */; };
+		8E18F5F31DA480968F1B7BAF /* Phase3And4Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10E80A496B5AA5ED8C587D1 /* Phase3And4Tests.swift */; };
+		D30E911D30E4976787E375BD /* Phase5And6Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E91698BE0545D470A5BEE4F /* Phase5And6Tests.swift */; };
+		238B41AE1FD43D45BDD5E6FA /* SoHuiUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80EED7C2D2486FC084247D8D /* SoHuiUITests.swift */; };
+		9A22CAA725172A5E0AD8A8AE /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = C941D07DF479DCFE6263B52E /* GRDB */; };
+		B86748287B007D0C4CACD707 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 72A6F06B329C4E16AB557358 /* GoogleSignIn */; };
+		325A205FF5EB5092ED04CA84 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 816C231D263D9C1ED74BAAAB /* GoogleSignInSwift */; };
+		008C907C7D84D4D6851672D5 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 04F1CA531284843C92268F03 /* ZIPFoundation */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B10D1B1C2935E7D9617CA31C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1781F676DEDF5767F3243DB0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C96CD70E2E6DEEDE366BAEBF;
+			remoteInfo = SoHui;
+		};
+		F27AA24FA31ABE07A2C79953 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1781F676DEDF5767F3243DB0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C96CD70E2E6DEEDE366BAEBF;
+			remoteInfo = SoHui;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		74B4370AA2C9AAF9D9A280E6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = SoHui/Resources/Assets.xcassets; sourceTree = "<group>"; };
+		34F5695BF8D07637DEDABED4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = SoHui/Configuration/Info.plist; sourceTree = "<group>"; };
+		DFB97E495CBDFBF7C11B6BE8 /* SoHui.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SoHui/Configuration/SoHui.entitlements; sourceTree = "<group>"; };
+		CFBBF51B237C51DF1CC692C5 /* GoogleOAuth.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text; path = SoHui/Configuration/GoogleOAuth.xcconfig.example; sourceTree = "<group>"; };
+		AE159272D0319B8C9182D1BC /* SoHui.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SoHui.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		39A4102551B25C823BA2CC68 /* SoHuiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SoHuiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BAFCE6015B85173CC34C9A20 /* SoHuiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SoHuiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF4E881ADE68DB3B682B6438 /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/App/AppDependencies.swift"; sourceTree = "<group>"; };
+		B1DE52511EF275E2D1A44994 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/App/MainTabView.swift"; sourceTree = "<group>"; };
+		6FA5F198CA67593DED8B6C72 /* SoHuiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/App/SoHuiApp.swift"; sourceTree = "<group>"; };
+		106C1DA3DD2B909C78E78C52 /* ShareSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Components/ShareSheetView.swift"; sourceTree = "<group>"; };
+		AB3B2CE1BC47BC2CB89AF092 /* SharedViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Components/SharedViews.swift"; sourceTree = "<group>"; };
+		6FE166216E0B2C014614299A /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Components/Theme.swift"; sourceTree = "<group>"; };
+		583042E9BB3D8F741FA0BBFC /* VNDTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Components/VNDTextField.swift"; sourceTree = "<group>"; };
+		CC16DB88D9D116DEFECB171C /* DatabaseMigrations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Database/DatabaseMigrations.swift"; sourceTree = "<group>"; };
+		392EBB698FEC28AADBED6E45 /* DatabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Database/DatabaseService.swift"; sourceTree = "<group>"; };
+		E578E7D7F6836F7D46C808C1 /* AppEnums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Models/AppEnums.swift"; sourceTree = "<group>"; };
+		DE44163147490363BE75CB90 /* AppSetting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Models/AppSetting.swift"; sourceTree = "<group>"; };
+		3B425924966E07E222E9C27A /* AuditLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Models/AuditLog.swift"; sourceTree = "<group>"; };
+		0BBC71CC979CBE474431C138 /* BackupHistoryRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Models/BackupHistoryRecord.swift"; sourceTree = "<group>"; };
+		94D5C1B3FF14CEA008F092C1 /* HuiDraw.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Models/HuiDraw.swift"; sourceTree = "<group>"; };
+		37768815CED0FA58CA0F0BC5 /* HuiGridReportModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Models/HuiGridReportModel.swift"; sourceTree = "<group>"; };
+		B349C27E43DFC5F6736F15ED /* HuiGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Models/HuiGroup.swift"; sourceTree = "<group>"; };
+		17C37237616C50C4CBFC450A /* HuiPeriod.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Models/HuiPeriod.swift"; sourceTree = "<group>"; };
+		E6DC905EF7B3ECFA50E5272F /* HuiShare.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Models/HuiShare.swift"; sourceTree = "<group>"; };
+		44913AB003B902CAB79AD51F /* Member.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Models/Member.swift"; sourceTree = "<group>"; };
+		31131CD35BE58EB17000F522 /* AuditLogRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Repositories/AuditLogRepository.swift"; sourceTree = "<group>"; };
+		84A52E677AA336CA9CACC8AA /* BackupHistoryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Repositories/BackupHistoryRepository.swift"; sourceTree = "<group>"; };
+		432B5B8C7E9584ED7A8A79DB /* HuiDrawRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Repositories/HuiDrawRepository.swift"; sourceTree = "<group>"; };
+		9C4572AC1F83104719BDF5ED /* HuiGroupRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Repositories/HuiGroupRepository.swift"; sourceTree = "<group>"; };
+		EA62E0C0B682DEE8CBF9900C /* HuiPeriodRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Repositories/HuiPeriodRepository.swift"; sourceTree = "<group>"; };
+		4E4B98C61959F814E2644D09 /* HuiShareRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Repositories/HuiShareRepository.swift"; sourceTree = "<group>"; };
+		824BF69D864E611E3AAFCB62 /* MemberRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Repositories/MemberRepository.swift"; sourceTree = "<group>"; };
+		00E9B4224DA4FCF2BCC23DDB /* SettingsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Repositories/SettingsRepository.swift"; sourceTree = "<group>"; };
+		2D2672332ED6DE57119CA7BD /* AppLockService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Security/AppLockService.swift"; sourceTree = "<group>"; };
+		2EC6EBAEFD51DD4D8EA8AA69 /* EncryptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Security/EncryptionService.swift"; sourceTree = "<group>"; };
+		8437BEB94556CA87AF86ADF8 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Security/KeychainService.swift"; sourceTree = "<group>"; };
+		851E4E4ED52464C983D67651 /* BackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/BackupService.swift"; sourceTree = "<group>"; };
+		58BEEE9C24BF5BAAEC9C2845 /* DemoDataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/DemoDataSeeder.swift"; sourceTree = "<group>"; };
+		4666B91E2993219FF9B07516 /* ExcelExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/ExcelExportService.swift"; sourceTree = "<group>"; };
+		E6BF2DB6ACB10679F937ADE1 /* ExportTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/ExportTypes.swift"; sourceTree = "<group>"; };
+		917AFB9BEEEFC58649A32F1B /* GoogleAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/GoogleAuthService.swift"; sourceTree = "<group>"; };
+		D5E46F8FEABE104D262CEEF3 /* GoogleDriveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/GoogleDriveService.swift"; sourceTree = "<group>"; };
+		B93EFF2B8735D6E108AE1A94 /* HuiDrawService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/HuiDrawService.swift"; sourceTree = "<group>"; };
+		3A40157B9D65C52877A646E1 /* HuiGroupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/HuiGroupService.swift"; sourceTree = "<group>"; };
+		5E272163C3A2F1456306416F /* HuiScheduleService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/HuiScheduleService.swift"; sourceTree = "<group>"; };
+		47A8617315ED6C5C589FBF66 /* MemberService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/MemberService.swift"; sourceTree = "<group>"; };
+		C7F824BBCB597F8BE7B5F864 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/NotificationService.swift"; sourceTree = "<group>"; };
+		02CE32B90456670FA73142FD /* PDFExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/PDFExportService.swift"; sourceTree = "<group>"; };
+		28FD20F4DEA5A10AFDECC1C8 /* PNGExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/PNGExportService.swift"; sourceTree = "<group>"; };
+		901AC44DD78C7A3A2031A05A /* ReportTableRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/ReportTableRenderer.swift"; sourceTree = "<group>"; };
+		52C54450EBF5F8BB39012D69 /* RestoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Services/RestoreService.swift"; sourceTree = "<group>"; };
+		94FDE985385BF245BF2594FA /* AppLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Utilities/AppLogger.swift"; sourceTree = "<group>"; };
+		0C4B32A3D902BECD5C135464 /* CurrencyFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Utilities/CurrencyFormatter.swift"; sourceTree = "<group>"; };
+		A658EC4614850999EFEEA724 /* SafeFileNamer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Utilities/SafeFileNamer.swift"; sourceTree = "<group>"; };
+		E12A063D9EE0CC4EC6B319DC /* VietnamCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Core/Utilities/VietnamCalendar.swift"; sourceTree = "<group>"; };
+		C2FA6BEF3A03BAD2BC62FB48 /* BackupHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Backup/BackupHistoryView.swift"; sourceTree = "<group>"; };
+		11BF52FCF24DA37FF1584852 /* BackupPasswordSetupSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Backup/BackupPasswordSetupSheet.swift"; sourceTree = "<group>"; };
+		C5468A8267D54D14486CA5DB /* BackupSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Backup/BackupSettingsView.swift"; sourceTree = "<group>"; };
+		526CD5CB5CE5F89CA6EA792A /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Dashboard/DashboardView.swift"; sourceTree = "<group>"; };
+		EF1B83505DD18CD084438259 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Dashboard/DashboardViewModel.swift"; sourceTree = "<group>"; };
+		94BD7E03495CC5B9DB3DA451 /* AuditHistorySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/DrawEntry/AuditHistorySheet.swift"; sourceTree = "<group>"; };
+		A7EB6F8378CA4636859876DC /* DrawEntrySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/DrawEntry/DrawEntrySheet.swift"; sourceTree = "<group>"; };
+		7DBDCEAC16630BBD3D921B46 /* ExportOptionsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Export/ExportOptionsSheet.swift"; sourceTree = "<group>"; };
+		6F21C3877EBDC095C888AB51 /* ExportPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Export/ExportPreviewView.swift"; sourceTree = "<group>"; };
+		F1A20C7C6CD43C2693789B91 /* HuiGridCollectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/HuiGrid/HuiGridCollectionView.swift"; sourceTree = "<group>"; };
+		34E0DF842C9F0D91003A6873 /* HuiGridCollectionViewLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/HuiGrid/HuiGridCollectionViewLayout.swift"; sourceTree = "<group>"; };
+		748B663AA916576C3E4DF9DF /* HuiGridScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/HuiGrid/HuiGridScreen.swift"; sourceTree = "<group>"; };
+		E6FC489E01185364458819FA /* HuiGridViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/HuiGrid/HuiGridViewModel.swift"; sourceTree = "<group>"; };
+		6A0DFA8BDFDC15815CB38749 /* HuiGroupDetailOverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/HuiGroups/HuiGroupDetailOverviewView.swift"; sourceTree = "<group>"; };
+		942F36840EE2F17F93C7F724 /* HuiGroupEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/HuiGroups/HuiGroupEditorView.swift"; sourceTree = "<group>"; };
+		ADE8B35909B06200CFF83977 /* HuiGroupEditorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/HuiGroups/HuiGroupEditorViewModel.swift"; sourceTree = "<group>"; };
+		A16F571E7A8644D91FC41F36 /* HuiGroupsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/HuiGroups/HuiGroupsListView.swift"; sourceTree = "<group>"; };
+		FE9FE85210360A6A6DFAED0D /* HuiGroupsListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/HuiGroups/HuiGroupsListViewModel.swift"; sourceTree = "<group>"; };
+		BB399464D06897BE9BA08CAC /* PeriodScheduleEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/HuiGroups/PeriodScheduleEditorView.swift"; sourceTree = "<group>"; };
+		57AA3F86620A37AFBA0A2FD1 /* MemberDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Members/MemberDetailView.swift"; sourceTree = "<group>"; };
+		7F5908DF3CAD28312045E9E0 /* MembersListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Members/MembersListView.swift"; sourceTree = "<group>"; };
+		4E7785F56209BD5F4194E3AE /* MembersListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Members/MembersListViewModel.swift"; sourceTree = "<group>"; };
+		375FDE5B6D2022F577ECF629 /* QuickAddSharesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Members/QuickAddSharesSheet.swift"; sourceTree = "<group>"; };
+		EC9BB730EAEF481601E720DE /* ReorderSharesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Members/ReorderSharesView.swift"; sourceTree = "<group>"; };
+		F5EFEEBCFB0CBBDC220373F9 /* RestoreFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Restore/RestoreFlowView.swift"; sourceTree = "<group>"; };
+		CE89E3FEC4E2131AFBFEC02C /* AppLockOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Settings/AppLockOverlayView.swift"; sourceTree = "<group>"; };
+		F5B2951A884D12A7B499A3AD /* InfoPagesViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Settings/InfoPagesViews.swift"; sourceTree = "<group>"; };
+		F9848D7DF34E55119F658D0A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Settings/SettingsView.swift"; sourceTree = "<group>"; };
+		1B23845892517C617CACEADF /* TrashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SoHui/Features/Settings/TrashView.swift"; sourceTree = "<group>"; };
+		A294E9200FC093329045F8FA /* Phase1And2Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/Phase1And2Tests.swift"; sourceTree = "<group>"; };
+		B10E80A496B5AA5ED8C587D1 /* Phase3And4Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/Phase3And4Tests.swift"; sourceTree = "<group>"; };
+		0E91698BE0545D470A5BEE4F /* Phase5And6Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/Phase5And6Tests.swift"; sourceTree = "<group>"; };
+		80EED7C2D2486FC084247D8D /* SoHuiUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITests/SoHuiUITests.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C9CA6152344BFED51168D765 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A22CAA725172A5E0AD8A8AE /* GRDB in Frameworks */,
+				B86748287B007D0C4CACD707 /* GoogleSignIn in Frameworks */,
+				325A205FF5EB5092ED04CA84 /* GoogleSignInSwift in Frameworks */,
+				008C907C7D84D4D6851672D5 /* ZIPFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D27AC12FC3E4BC51E895943 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0B3BF33C4D2BA57BBC9853C8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A85897F1A32FE9B91C081CD = {
+			isa = PBXGroup;
+			children = (
+				DEAB7255D9759E372721B8A9 /* SoHui */,
+				BB3AEAEB15E44910A6F7FEFC /* Tests */,
+				E3C8F6F44D07B0D1F24AA9D9 /* UITests */,
+				B88D7E26791946AEFDCC8BB7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B88D7E26791946AEFDCC8BB7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AE159272D0319B8C9182D1BC /* SoHui.app */,
+				39A4102551B25C823BA2CC68 /* SoHuiTests.xctest */,
+				BAFCE6015B85173CC34C9A20 /* SoHuiUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DEAB7255D9759E372721B8A9 /* SoHui */ = {
+			isa = PBXGroup;
+			children = (
+				C0E1EC621062F32B082262CE /* Configuration */,
+				49D748FE8E69F48866B4C7AD /* Resources */,
+				AF4E881ADE68DB3B682B6438 /* AppDependencies.swift */,
+				B1DE52511EF275E2D1A44994 /* MainTabView.swift */,
+				6FA5F198CA67593DED8B6C72 /* SoHuiApp.swift */,
+				106C1DA3DD2B909C78E78C52 /* ShareSheetView.swift */,
+				AB3B2CE1BC47BC2CB89AF092 /* SharedViews.swift */,
+				6FE166216E0B2C014614299A /* Theme.swift */,
+				583042E9BB3D8F741FA0BBFC /* VNDTextField.swift */,
+				CC16DB88D9D116DEFECB171C /* DatabaseMigrations.swift */,
+				392EBB698FEC28AADBED6E45 /* DatabaseService.swift */,
+				E578E7D7F6836F7D46C808C1 /* AppEnums.swift */,
+				DE44163147490363BE75CB90 /* AppSetting.swift */,
+				3B425924966E07E222E9C27A /* AuditLog.swift */,
+				0BBC71CC979CBE474431C138 /* BackupHistoryRecord.swift */,
+				94D5C1B3FF14CEA008F092C1 /* HuiDraw.swift */,
+				37768815CED0FA58CA0F0BC5 /* HuiGridReportModel.swift */,
+				B349C27E43DFC5F6736F15ED /* HuiGroup.swift */,
+				17C37237616C50C4CBFC450A /* HuiPeriod.swift */,
+				E6DC905EF7B3ECFA50E5272F /* HuiShare.swift */,
+				44913AB003B902CAB79AD51F /* Member.swift */,
+				31131CD35BE58EB17000F522 /* AuditLogRepository.swift */,
+				84A52E677AA336CA9CACC8AA /* BackupHistoryRepository.swift */,
+				432B5B8C7E9584ED7A8A79DB /* HuiDrawRepository.swift */,
+				9C4572AC1F83104719BDF5ED /* HuiGroupRepository.swift */,
+				EA62E0C0B682DEE8CBF9900C /* HuiPeriodRepository.swift */,
+				4E4B98C61959F814E2644D09 /* HuiShareRepository.swift */,
+				824BF69D864E611E3AAFCB62 /* MemberRepository.swift */,
+				00E9B4224DA4FCF2BCC23DDB /* SettingsRepository.swift */,
+				2D2672332ED6DE57119CA7BD /* AppLockService.swift */,
+				2EC6EBAEFD51DD4D8EA8AA69 /* EncryptionService.swift */,
+				8437BEB94556CA87AF86ADF8 /* KeychainService.swift */,
+				851E4E4ED52464C983D67651 /* BackupService.swift */,
+				58BEEE9C24BF5BAAEC9C2845 /* DemoDataSeeder.swift */,
+				4666B91E2993219FF9B07516 /* ExcelExportService.swift */,
+				E6BF2DB6ACB10679F937ADE1 /* ExportTypes.swift */,
+				917AFB9BEEEFC58649A32F1B /* GoogleAuthService.swift */,
+				D5E46F8FEABE104D262CEEF3 /* GoogleDriveService.swift */,
+				B93EFF2B8735D6E108AE1A94 /* HuiDrawService.swift */,
+				3A40157B9D65C52877A646E1 /* HuiGroupService.swift */,
+				5E272163C3A2F1456306416F /* HuiScheduleService.swift */,
+				47A8617315ED6C5C589FBF66 /* MemberService.swift */,
+				C7F824BBCB597F8BE7B5F864 /* NotificationService.swift */,
+				02CE32B90456670FA73142FD /* PDFExportService.swift */,
+				28FD20F4DEA5A10AFDECC1C8 /* PNGExportService.swift */,
+				901AC44DD78C7A3A2031A05A /* ReportTableRenderer.swift */,
+				52C54450EBF5F8BB39012D69 /* RestoreService.swift */,
+				94FDE985385BF245BF2594FA /* AppLogger.swift */,
+				0C4B32A3D902BECD5C135464 /* CurrencyFormatter.swift */,
+				A658EC4614850999EFEEA724 /* SafeFileNamer.swift */,
+				E12A063D9EE0CC4EC6B319DC /* VietnamCalendar.swift */,
+				C2FA6BEF3A03BAD2BC62FB48 /* BackupHistoryView.swift */,
+				11BF52FCF24DA37FF1584852 /* BackupPasswordSetupSheet.swift */,
+				C5468A8267D54D14486CA5DB /* BackupSettingsView.swift */,
+				526CD5CB5CE5F89CA6EA792A /* DashboardView.swift */,
+				EF1B83505DD18CD084438259 /* DashboardViewModel.swift */,
+				94BD7E03495CC5B9DB3DA451 /* AuditHistorySheet.swift */,
+				A7EB6F8378CA4636859876DC /* DrawEntrySheet.swift */,
+				7DBDCEAC16630BBD3D921B46 /* ExportOptionsSheet.swift */,
+				6F21C3877EBDC095C888AB51 /* ExportPreviewView.swift */,
+				F1A20C7C6CD43C2693789B91 /* HuiGridCollectionView.swift */,
+				34E0DF842C9F0D91003A6873 /* HuiGridCollectionViewLayout.swift */,
+				748B663AA916576C3E4DF9DF /* HuiGridScreen.swift */,
+				E6FC489E01185364458819FA /* HuiGridViewModel.swift */,
+				6A0DFA8BDFDC15815CB38749 /* HuiGroupDetailOverviewView.swift */,
+				942F36840EE2F17F93C7F724 /* HuiGroupEditorView.swift */,
+				ADE8B35909B06200CFF83977 /* HuiGroupEditorViewModel.swift */,
+				A16F571E7A8644D91FC41F36 /* HuiGroupsListView.swift */,
+				FE9FE85210360A6A6DFAED0D /* HuiGroupsListViewModel.swift */,
+				BB399464D06897BE9BA08CAC /* PeriodScheduleEditorView.swift */,
+				57AA3F86620A37AFBA0A2FD1 /* MemberDetailView.swift */,
+				7F5908DF3CAD28312045E9E0 /* MembersListView.swift */,
+				4E7785F56209BD5F4194E3AE /* MembersListViewModel.swift */,
+				375FDE5B6D2022F577ECF629 /* QuickAddSharesSheet.swift */,
+				EC9BB730EAEF481601E720DE /* ReorderSharesView.swift */,
+				F5EFEEBCFB0CBBDC220373F9 /* RestoreFlowView.swift */,
+				CE89E3FEC4E2131AFBFEC02C /* AppLockOverlayView.swift */,
+				F5B2951A884D12A7B499A3AD /* InfoPagesViews.swift */,
+				F9848D7DF34E55119F658D0A /* SettingsView.swift */,
+				1B23845892517C617CACEADF /* TrashView.swift */,
+			);
+			name = SoHui;
+			sourceTree = "<group>";
+		};
+		C0E1EC621062F32B082262CE /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				34F5695BF8D07637DEDABED4 /* Info.plist */,
+				DFB97E495CBDFBF7C11B6BE8 /* SoHui.entitlements */,
+				CFBBF51B237C51DF1CC692C5 /* GoogleOAuth.xcconfig.example */,
+			);
+			name = Configuration;
+			sourceTree = "<group>";
+		};
+		49D748FE8E69F48866B4C7AD /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				74B4370AA2C9AAF9D9A280E6 /* Assets.xcassets */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		BB3AEAEB15E44910A6F7FEFC /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				A294E9200FC093329045F8FA /* Phase1And2Tests.swift */,
+				B10E80A496B5AA5ED8C587D1 /* Phase3And4Tests.swift */,
+				0E91698BE0545D470A5BEE4F /* Phase5And6Tests.swift */,
+			);
+			name = Tests;
+			sourceTree = "<group>";
+		};
+		E3C8F6F44D07B0D1F24AA9D9 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				80EED7C2D2486FC084247D8D /* SoHuiUITests.swift */,
+			);
+			name = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C96CD70E2E6DEEDE366BAEBF /* SoHui */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 94CF95064F0B2CB934AF2EA1 /* Build configuration list for PBXNativeTarget "SoHui" */;
+			buildPhases = (
+				8DAE9C34C85542F9903EEFA4 /* Sources */,
+				C9CA6152344BFED51168D765 /* Frameworks */,
+				214EAFDDECD4447341A419D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SoHui;
+			packageProductDependencies = (
+				C941D07DF479DCFE6263B52E /* GRDB */,
+				72A6F06B329C4E16AB557358 /* GoogleSignIn */,
+				816C231D263D9C1ED74BAAAB /* GoogleSignInSwift */,
+				04F1CA531284843C92268F03 /* ZIPFoundation */,
+			);
+			productName = SoHui;
+			productReference = AE159272D0319B8C9182D1BC /* SoHui.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C84D1ECFF851CB5028C8F860 /* SoHuiTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 108AA02AEE8595A821BF66A8 /* Build configuration list for PBXNativeTarget "SoHuiTests" */;
+			buildPhases = (
+				72C76486F12816B2584F5FFE /* Sources */,
+				4D27AC12FC3E4BC51E895943 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1B8EBDF6ECB4F7DB334D6D8B /* PBXTargetDependency */,
+			);
+			name = SoHuiTests;
+			productName = SoHuiTests;
+			productReference = 39A4102551B25C823BA2CC68 /* SoHuiTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8BA1063AF72AF6E382B2DC35 /* SoHuiUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3FAC1926503F40B7B174640 /* Build configuration list for PBXNativeTarget "SoHuiUITests" */;
+			buildPhases = (
+				30306FCB18BA23F927409695 /* Sources */,
+				0B3BF33C4D2BA57BBC9853C8 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A38FD9E1356E6ED8F34B2FF7 /* PBXTargetDependency */,
+			);
+			name = SoHuiUITests;
+			productName = SoHuiUITests;
+			productReference = BAFCE6015B85173CC34C9A20 /* SoHuiUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1781F676DEDF5767F3243DB0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 9B7A4A2B574091F58331C211 /* Build configuration list for PBXProject "SoHui" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = vi;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				vi,
+				en,
+				Base,
+			);
+			mainGroup = 0A85897F1A32FE9B91C081CD;
+			packageReferences = (
+				8DAA351BB2374C1708F22ED5 /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+				F00D371E54A032D0300AAD59 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				8BECF1D478B9216D431B4948 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+			);
+			productRefGroup = B88D7E26791946AEFDCC8BB7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C96CD70E2E6DEEDE366BAEBF /* SoHui */,
+				C84D1ECFF851CB5028C8F860 /* SoHuiTests */,
+				8BA1063AF72AF6E382B2DC35 /* SoHuiUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		214EAFDDECD4447341A419D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F43B67D1A5E171CC5FF54E75 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8DAE9C34C85542F9903EEFA4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C52859B31E01B391999A23E3 /* AppDependencies.swift in Sources */,
+				251454D4CF12CF252D3708ED /* MainTabView.swift in Sources */,
+				E21923515B37FD5B3C9C2E02 /* SoHuiApp.swift in Sources */,
+				02A62DED50546FB8ABBB7A1C /* ShareSheetView.swift in Sources */,
+				D1CD78BAE7F9FBD6BCE52D2A /* SharedViews.swift in Sources */,
+				ACD7D836F44C9DFC84001766 /* Theme.swift in Sources */,
+				F6EAD12658CC55BEBF880D78 /* VNDTextField.swift in Sources */,
+				90B7642EEEDC1248A7F4D40A /* DatabaseMigrations.swift in Sources */,
+				80BA955A2BAA311D3E21A863 /* DatabaseService.swift in Sources */,
+				FC38D72B1D99E2C44D6CA5DA /* AppEnums.swift in Sources */,
+				16FA1D012657D02131C56DBC /* AppSetting.swift in Sources */,
+				74527B05A746B8E3EBFF75AB /* AuditLog.swift in Sources */,
+				9465AAE36D64A31CD75177A9 /* BackupHistoryRecord.swift in Sources */,
+				9885ECED67205673F08449FA /* HuiDraw.swift in Sources */,
+				8EFF77F1D6D2A07658E09278 /* HuiGridReportModel.swift in Sources */,
+				701573976528B538ADD2CAD6 /* HuiGroup.swift in Sources */,
+				A386DB548B4DDAD63B26BAA1 /* HuiPeriod.swift in Sources */,
+				83E3B09280474F133930CBE4 /* HuiShare.swift in Sources */,
+				854E302908B2124DBBA1E6B7 /* Member.swift in Sources */,
+				07E5F3E841183BBA9654E4D9 /* AuditLogRepository.swift in Sources */,
+				039B1AFACE35EB3A99C250AA /* BackupHistoryRepository.swift in Sources */,
+				41F487E08FE50BBDF7888964 /* HuiDrawRepository.swift in Sources */,
+				E3F4692CB13A7900F5963AC2 /* HuiGroupRepository.swift in Sources */,
+				B6FFB0D2F9FC68BB825B511D /* HuiPeriodRepository.swift in Sources */,
+				1EF217AB0F7B26DB4FEE63A0 /* HuiShareRepository.swift in Sources */,
+				6EB80C40360D500536A0B66E /* MemberRepository.swift in Sources */,
+				35A01EEDA9D2AA7250BF71BC /* SettingsRepository.swift in Sources */,
+				654D9D1531A8AB5343051619 /* AppLockService.swift in Sources */,
+				07D605785348C0A485A195EC /* EncryptionService.swift in Sources */,
+				D8A080B5EDBC8FBAC2CB9935 /* KeychainService.swift in Sources */,
+				85173353912242C84AAA0B0A /* BackupService.swift in Sources */,
+				69DF454F8E850F90DA06617E /* DemoDataSeeder.swift in Sources */,
+				E42DDE50FE57A34A51AAEF3B /* ExcelExportService.swift in Sources */,
+				D4660CCE07280895F1FF365C /* ExportTypes.swift in Sources */,
+				137B683D63A251D2ACF8947E /* GoogleAuthService.swift in Sources */,
+				5A05EE5E66A65FFDDA67C039 /* GoogleDriveService.swift in Sources */,
+				41FA59062B99D441BE22D8AA /* HuiDrawService.swift in Sources */,
+				869CD7D1F2CFDDEC677876A7 /* HuiGroupService.swift in Sources */,
+				9562D7B0932944C6E190BE28 /* HuiScheduleService.swift in Sources */,
+				3F44F0D8C08CFD2D0C75330E /* MemberService.swift in Sources */,
+				0C5B383D26B186A9A45B6792 /* NotificationService.swift in Sources */,
+				F85784B344539670C20D9483 /* PDFExportService.swift in Sources */,
+				A8C07BEDB02B8B77284FDB9E /* PNGExportService.swift in Sources */,
+				0A60B267FF309CA09FCDABEC /* ReportTableRenderer.swift in Sources */,
+				B6922EA259B190A3D28650EB /* RestoreService.swift in Sources */,
+				8B9FB892C52F5511AF1E78FE /* AppLogger.swift in Sources */,
+				458AB015E4D397989F0D17EB /* CurrencyFormatter.swift in Sources */,
+				266E07A0F4C1607E26CB222F /* SafeFileNamer.swift in Sources */,
+				8F43AA666A4A4ABE7CC81016 /* VietnamCalendar.swift in Sources */,
+				1E75E37EE9F737A7E34720E7 /* BackupHistoryView.swift in Sources */,
+				FB507813B0FABE4886F00FE0 /* BackupPasswordSetupSheet.swift in Sources */,
+				DDCDA67E741D741BADC021FC /* BackupSettingsView.swift in Sources */,
+				71F009AA34B6E6AA07911E6E /* DashboardView.swift in Sources */,
+				E6A5BCC98D3264B5CDE5533D /* DashboardViewModel.swift in Sources */,
+				57BFA75534003444CFC8102B /* AuditHistorySheet.swift in Sources */,
+				E1A705BAC791278B81D8B2A1 /* DrawEntrySheet.swift in Sources */,
+				7CF9A36487F026F0B9EC51D5 /* ExportOptionsSheet.swift in Sources */,
+				7A7CB789780DB9DD946A8914 /* ExportPreviewView.swift in Sources */,
+				31F7A474A703DECAF3D55529 /* HuiGridCollectionView.swift in Sources */,
+				64C33AEDB8B6C210F61FEF04 /* HuiGridCollectionViewLayout.swift in Sources */,
+				84869315029BDAC34B61826A /* HuiGridScreen.swift in Sources */,
+				2BEF1E06DEE947297AD9D753 /* HuiGridViewModel.swift in Sources */,
+				E5B1F1AE069215405DB6E95F /* HuiGroupDetailOverviewView.swift in Sources */,
+				F55F379C8FD1237BF9FC0CA4 /* HuiGroupEditorView.swift in Sources */,
+				03A69E13BAB08F51EB858009 /* HuiGroupEditorViewModel.swift in Sources */,
+				19A3DCD805F56D87FC695C70 /* HuiGroupsListView.swift in Sources */,
+				38ED9BCF815581D79BF8EA6B /* HuiGroupsListViewModel.swift in Sources */,
+				2A4B280460BC9349B4C7A3A1 /* PeriodScheduleEditorView.swift in Sources */,
+				608A53B298624A3A5DFA4EF7 /* MemberDetailView.swift in Sources */,
+				57DBC7E1EB24A79C02E76245 /* MembersListView.swift in Sources */,
+				829F1639D255B5BD533CD9DF /* MembersListViewModel.swift in Sources */,
+				7A2A09990F3D13C3CB8B1B82 /* QuickAddSharesSheet.swift in Sources */,
+				A47426B3B73F4B1D29F6C5A2 /* ReorderSharesView.swift in Sources */,
+				C956FEFED77A8D35DBD914C5 /* RestoreFlowView.swift in Sources */,
+				0A5A7C92452AA293FFA1A7A8 /* AppLockOverlayView.swift in Sources */,
+				FF8295E70BACBDDA7B25E76C /* InfoPagesViews.swift in Sources */,
+				5F205FCB296D93260995EB50 /* SettingsView.swift in Sources */,
+				B147A818867FA00CD9C60093 /* TrashView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		72C76486F12816B2584F5FFE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B240CB3ACEC3D3BEB4710CA2 /* Phase1And2Tests.swift in Sources */,
+				8E18F5F31DA480968F1B7BAF /* Phase3And4Tests.swift in Sources */,
+				D30E911D30E4976787E375BD /* Phase5And6Tests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		30306FCB18BA23F927409695 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				238B41AE1FD43D45BDD5E6FA /* SoHuiUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1B8EBDF6ECB4F7DB334D6D8B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C96CD70E2E6DEEDE366BAEBF /* SoHui */;
+			targetProxy = B10D1B1C2935E7D9617CA31C /* PBXContainerItemProxy */;
+		};
+		A38FD9E1356E6ED8F34B2FF7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C96CD70E2E6DEEDE366BAEBF /* SoHui */;
+			targetProxy = F27AA24FA31ABE07A2C79953 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		720053A8D23AE1812A418094 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_LANGUAGE = vi;
+				ENABLE_TESTABILITY = YES;
+				GOOGLE_IOS_CLIENT_ID = "";
+				GOOGLE_REVERSED_CLIENT_ID = com.googleusercontent.apps.placeholder;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		935AC6FFCB996012ECD3A455 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_LANGUAGE = vi;
+				GOOGLE_IOS_CLIENT_ID = "";
+				GOOGLE_REVERSED_CLIENT_ID = com.googleusercontent.apps.placeholder;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6FD51FE8A48050B44AFCCF21 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SoHui/Configuration/SoHui.entitlements;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = SoHui/Configuration/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.sohui;
+				PRODUCT_NAME = SoHui;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		B2F784F5305FC92A81050698 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SoHui/Configuration/SoHui.entitlements;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = SoHui/Configuration/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.sohui;
+				PRODUCT_NAME = SoHui;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		4F1805E2FEC17D315B8F5CF3 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.sohui.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoHui.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SoHui";
+			};
+			name = Debug;
+		};
+		68D252F1D9E55DEBB9712E88 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.sohui.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoHui.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SoHui";
+			};
+			name = Release;
+		};
+		FF7DC89E05A21E0233B52F8D /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.sohui.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = SoHui;
+			};
+			name = Debug;
+		};
+		0BABE679A43EDD5F5CE5F451 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.sohui.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = SoHui;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9B7A4A2B574091F58331C211 /* Build configuration list for PBXProject "SoHui" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				720053A8D23AE1812A418094 /* Debug */,
+				935AC6FFCB996012ECD3A455 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		94CF95064F0B2CB934AF2EA1 /* Build configuration list for PBXNativeTarget "SoHui" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				6FD51FE8A48050B44AFCCF21 /* Debug */,
+				B2F784F5305FC92A81050698 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		108AA02AEE8595A821BF66A8 /* Build configuration list for PBXNativeTarget "SoHuiTests" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				4F1805E2FEC17D315B8F5CF3 /* Debug */,
+				68D252F1D9E55DEBB9712E88 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D3FAC1926503F40B7B174640 /* Build configuration list for PBXNativeTarget "SoHuiUITests" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				FF7DC89E05A21E0233B52F8D /* Debug */,
+				0BABE679A43EDD5F5CE5F451 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8DAA351BB2374C1708F22ED5 /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+		F00D371E54A032D0300AAD59 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.0.0;
+			};
+		};
+		8BECF1D478B9216D431B4948 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZIPFoundation.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.19;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C941D07DF479DCFE6263B52E /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8DAA351BB2374C1708F22ED5 /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+		72A6F06B329C4E16AB557358 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F00D371E54A032D0300AAD59 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		816C231D263D9C1ED74BAAAB /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F00D371E54A032D0300AAD59 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		04F1CA531284843C92268F03 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8BECF1D478B9216D431B4948 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1781F676DEDF5767F3243DB0 /* Project object */;
+}
